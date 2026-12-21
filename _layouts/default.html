@@ -17,5 +17,8 @@
     <main class="page">
         {{ content }}
     </main>
+    {%- if site.statcounter and jekyll.environment == "production" %}
+    {% include statcounter.html %}
+    {%- endif %}
 </body>
 </html>

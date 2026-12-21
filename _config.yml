@@ -13,6 +13,12 @@ collections:
 # A publication's `date` is only used for ordering, so allow future dates.
 future: true
 
+# Visitor statistics (Statcounter). Only loads on the live site, not in local
+# previews. Delete this block to turn tracking off.
+statcounter:
+  project: 13382847
+  security: "081feba3"
+
 exclude:
   - README.md
   - LICENSE
