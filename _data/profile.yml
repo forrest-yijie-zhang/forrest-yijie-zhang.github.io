@@ -1,77 +1,21 @@
-primary_name: "Yijie Zhang"
-secondary_name: ""
-navbar_name: "Yijie Zhang"
+name: Yijie Zhang
+role: Ph.D. student, McGill University & Mila
+portrait: /assets/images/photos/webpage1.jpg
 
-positions:
-# - logo: /assets/images/badges/mcgill.jpg  # Logo is optional
-#   name: Position 1 with logo
-# - name: Ph.D. student at <a href="https://www.mcgill.ca/" target="_blank">McGill University </a> and <a href="https://mila.quebec/en" target="_blank">MILA - Québec AI Institute </a> 
+links:
+  - name: Email
+    url: mailto:yj.zhang@mail.mcgill.ca
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=Q9Gby5wAAAAJ
+  - name: GitHub
+    url: https://github.com/forrest-yijie-zhang
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/yijie-zhang-857769216
+  # To add a CV: put the PDF at assets/cv.pdf and uncomment these two lines.
+  # - name: CV
+  #   url: /assets/cv.pdf
 
-
-email: "yj.zhang@mail.mcgill.ca"
-# cv_link: link-to-your-cv-file
-gscholar: Q9Gby5wAAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: forrest-yijie-zhang
-twitter: your_twitter_id  # Do not include the '@' symbol
-# wechat_qrcode: /assets/images/etc/wechat.jpg
-# wechat_prompt: >-
-#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
-linkedin: yijie-zhang-857769216
-# orcid: 0000-0000-0000-0000
-
-short_bio_text_justify: false
-short_bio: >-
-  <p>
-   Bonjour Hi! I am a first-year Computer Science Ph.D. student at <a href=" https://www.mcgill.ca/" target="_blank"> McGill University </a> 
-   and <a href="https://mila.quebec/en/directory/yijie-zhang" target="_blank"> MILA - Québec AI Institute </a>, advised by <a href="https://scholar.google.ca/citations?user=8vXnOQsAAAAJ&hl=en" target="_blank"> Prof. Mathieu Blanchette</a>. 
-   Prior to this, I obtained my Master's degree from the same department in August 2024.
-  </p>
-  <p>
-  My research interests lie at the intersection of artificial intelligence and computational biology. Currently, I am focused on developing accurate 
-  and lightweight encoders to enhance the understanding of structure-function relationships in various biomolecules.
-  </p>
-
-  <p>
-  Aussi, je suis en train d'apprendre le français :)
-  </p>
-
-portrait_url: /assets/images/photos/webpage1.jpg
-portrait_caption: >-
-  On McGill 2024 Fall Convocation
-
-education:
-- name: McGill University, MILA
-  logo: /assets/images/badges/mcgill.png
-  position: >- 
-    School of Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-
-# - name: McGill University
-#   logo: /assets/images/badges/mila.png
-#  position: Msc in Computer Science
-#   date: Sep. 2024 - present
-
-- name: McGill University
-  logo: /assets/images/badges/mcgill.png
-  position: Master of Science in Computer Science
-  date: Jan. 2023 - Aug. 2024
-
-# - name: Komodo monitor lizard University
-#   logo: /assets/images/badges/bupt.jpg
-#   position: B.Eng. in Information Engineering
-#   date: Sep. 2018 - Jul. 2022
-
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
-
-awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award 
-  date: 2021
+bio: |
+  <p>I'm a Ph.D. student in Computer Science at <a href="https://www.mcgill.ca/">McGill University</a> and <a href="https://mila.quebec/en">Mila</a>, advised by <a href="https://www.cs.mcgill.ca/~blanchem/">Prof. Mathieu Blanchette</a>. Before that I did my M.Sc. at McGill and a B.Eng. at Beijing University of Posts and Telecommunications. I'm currently a research intern at <a href="https://www.valencelabs.com/">Valence Labs</a>, working with <a href="https://folinoid.com/">Dr. Emmanuel Bengio</a>.</p>
+  <p>My research focuses on machine learning for biology. Most of my work has been on structure-based models for biomolecules, including inverse folding for proteins, RNA and their complexes, antibody design, and protein–ligand binding affinity prediction. More recently, I've been developing statistical methods for auditing and correcting generative models.</p>
+  <p>I live in Montréal and I'm slowly learning French (lentement mais sûrement).</p>

@@ -1,0 +1,47 @@
+---
+title: "ODesign: A World Model for Biomolecular Interaction Design"
+status: preprint
+date: 2025-10-25
+venue: "arXiv 2025"
+link: https://arxiv.org/abs/2510.22304
+authors:
+  - "Odin Zhang"
+  - "Xujun Zhang"
+  - "Haitao Lin"
+  - "Cheng Tan"
+  - "Qinghan Wang"
+  - "Yuanle Mo"
+  - "Qiantai Feng"
+  - "Gang Du"
+  - "Yuntao Yu"
+  - "Zichang Jin"
+  - "Ziyi You"
+  - "Peicong Lin"
+  - "Yijie Zhang"
+  - "Yuyang Tao"
+  - "Shicheng Chen"
+  - "Jack Xiaoyu Chen"
+  - "Chenqing Hua"
+  - "Weibo Zhao"
+  - "Runze Ma"
+  - "Yunpeng Xia"
+  - "Kejun Ying"
+  - "Jun Li"
+  - "Yundian Zeng"
+  - "Lijun Lang"
+  - "Peichen Pan"
+  - "Hanqun Cao"
+  - "Zihao Song"
+  - "Bo Qiang"
+  - "Jiaqi Wang"
+  - "Pengfei Ji"
+  - "Lei Bai"
+  - "Jian Zhang"
+  - "Chang-yu Hsieh"
+  - "Pheng Ann Heng"
+  - "Siqi Sun"
+  - "Tingjun Hou"
+  - "Shuangjia Zheng"
+links:
+  arXiv: https://arxiv.org/abs/2510.22304
+---

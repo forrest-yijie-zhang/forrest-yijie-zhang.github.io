@@ -1,0 +1,8 @@
+{%- assign pub = include.pub -%}
+{%- assign me = site.data.profile.name -%}
+{%- capture me_bold %}<b>{{ me }}</b>{% endcapture -%}
+<li class="pub">
+    <div class="t">{% if pub.link %}<a href="{{ pub.link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</div>
+    <div class="a">{% for a in pub.authors %}{{ a | replace: me, me_bold }}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+    <div class="v"><em>{{ pub.venue }}</em>{% if pub.tag %}<span class="tag">{{ pub.tag }}</span>{% endif %}{% for l in pub.links %}<a href="{{ l[1] }}">{{ l[0] }}</a>{% endfor %}</div>
+</li>

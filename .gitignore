@@ -8,3 +8,6 @@ vendor/
 Gemfile.lock
 
 .DS_Store
+
+# Resume source has personal phone numbers; keep it out of the public repo.
+resume.tex

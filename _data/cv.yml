@@ -1,0 +1,28 @@
+# `org` is shown in bold and can contain a link; `org_extra` follows it in normal weight.
+
+education:
+  - org: McGill University & Mila
+    role: Ph.D. in Computer Science
+    note: Advised by Prof. Mathieu Blanchette
+    date: 2024 –
+  - org: McGill University
+    role: M.Sc. in Computer Science
+    note: Advised by Prof. Mathieu Blanchette
+    date: 2023 – 2024
+  - org: Beijing University of Posts and Telecommunications
+    role: B.Eng. in Information Engineering
+    date: 2018 – 2022
+
+internships:
+  - org: '<a href="https://www.valencelabs.com/">Valence Labs</a> (Recursion)'
+    role: Research Intern
+    note: 'Working with Dr. Emmanuel Bengio on extending <a href="https://arxiv.org/abs/2607.03513">AquaGen</a>, an all-atom explicit-solvent sampler, from hydration to absolute binding free energies.'
+    date: 2026 –
+  - org: MiraclePlus
+    org_extra: (formerly YC China)
+    role: Investment Strategy Intern
+    note: Technical due diligence on early-stage startups.
+    date: '2022'
+
+service:
+  - '<b>Reviewer.</b> NeurIPS 2024–2026, ICLR 2025–2027, ICML 2025–2026, AAAI 2026–2027, AISTATS 2024; Safe Generative AI workshop (SafeGenAI) at NeurIPS 2024.'

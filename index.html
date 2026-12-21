@@ -1,32 +1,105 @@
 ---
 layout: default
-title : Homepage
-navbar_title: Home
+news_shown: 5
 ---
-{% include widgets/profile_card.html %}
+{%- assign p = site.data.profile -%}
+{%- assign cv = site.data.cv -%}
+{%- assign pubs = site.publications | sort: "date" | reverse -%}
+{%- assign preprints = pubs | where: "status", "preprint" -%}
+{%- assign papers = pubs | where: "status", "published" -%}
 
-{% include widgets/debug_repo_name.html %}
+<header class="row intro">
+    <img class="portrait" src="{{ p.portrait | relative_url }}" alt="{{ p.name }}">
+    <div>
+        <h1>{{ p.name }}</h1>
+        <p class="role">{{ p.role }}</p>
+        <ul class="links">
+            {%- for l in p.links %}
+            <li><a href="{{ l.url }}">{{ l.name }}</a></li>
+            {%- endfor %}
+        </ul>
+    </div>
+</header>
 
-{% include widgets/debug_url.html %}
+<div class="row bio">
+    <div></div>
+    <div>
+        {{ p.bio }}
+    </div>
+</div>
 
-{% if site.data.display.homepage.show_experience %}
-    {% include widgets/experience_card.html %}
-{% endif %}
+<section class="row" id="news">
+    <h2>News</h2>
+    <div>
+        <ul class="plain news">
+            {%- for n in site.data.news limit: page.news_shown %}
+            <li><time>{{ n.date }}</time><span>{{ n.text }}</span></li>
+            {%- endfor %}
+        </ul>
+        {%- if site.data.news.size > page.news_shown %}
+        <details>
+            <summary>Older</summary>
+            <ul class="plain news">
+                {%- for n in site.data.news offset: page.news_shown %}
+                <li><time>{{ n.date }}</time><span>{{ n.text }}</span></li>
+                {%- endfor %}
+            </ul>
+        </details>
+        {%- endif %}
+    </div>
+</section>
 
-{% if site.data.display.homepage.show_news %}
-    {% assign count_news = site.news | size %}
-    {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-    {% endif %}
-{% endif %}
+<section class="row" id="publications">
+    <h2>Publications</h2>
+    <div>
+        {%- if preprints.size > 0 %}
+        <p class="pubgroup">Preprints</p>
+        <ul class="plain">
+            {%- for pub in preprints %}
+            {% include pub.html pub=pub %}
+            {%- endfor %}
+        </ul>
+        {%- endif %}
 
-{% if site.data.display.homepage.show_selected_publications %}
-    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-    {% 
-        include widgets/publication_card.html 
-        publications=pubs
-        title='Selected Publications'
-    %}
-{% endif %}
+        <p class="pubgroup">Conference &amp; journal papers</p>
+        <ul class="plain">
+            {%- for pub in papers %}
+            {% include pub.html pub=pub %}
+            {%- endfor %}
+        </ul>
+        <p class="note">* equal contribution</p>
+    </div>
+</section>
 
-{% include widgets/ac_services.html %}
+<section class="row" id="experience">
+    <h2>Experience</h2>
+    <div>
+        <p class="sub">Education</p>
+        <ul class="plain cv">
+            {%- for e in cv.education %}
+            <li><div><b>{{ e.org }}</b>{% if e.org_extra %} {{ e.org_extra }}{% endif %}, {{ e.role }}{% if e.note %}<div class="d">{{ e.note }}</div>{% endif %}</div><time>{{ e.date }}</time></li>
+            {%- endfor %}
+        </ul>
+
+        <p class="sub">Internships</p>
+        <ul class="plain cv">
+            {%- for e in cv.internships %}
+            <li><div><b>{{ e.org }}</b>{% if e.org_extra %} {{ e.org_extra }}{% endif %}, {{ e.role }}{% if e.note %}<div class="d">{{ e.note }}</div>{% endif %}</div><time>{{ e.date }}</time></li>
+            {%- endfor %}
+        </ul>
+    </div>
+</section>
+
+<section class="row svc" id="service">
+    <h2>Service</h2>
+    <div>
+        {%- for s in cv.service %}
+        <p>{{ s }}</p>
+        {%- endfor %}
+    </div>
+</section>
+
+<footer class="row">
+    <div></div>
+    <div>Last updated {{ site.time | date: "%B %Y" }}.</div>
+</footer>

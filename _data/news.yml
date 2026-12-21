@@ -1,0 +1,26 @@
+# Newest first. The first few (news_shown in index.html) are visible;
+# the rest are folded under "Older". `text` can contain HTML links.
+
+- date: Dec 2026
+  text: 'New preprint: <a href="https://arxiv.org/abs/2612.27676">ComplexMPNN</a>, scalable and universal biomolecular inverse folding.'
+
+- date: Dec 2026
+  text: '<em>Regional Mass Audits for Correcting Neural Samplers</em> accepted to ICLR 2027.'
+
+- date: May 2026
+  text: 'Started a research internship at Valence Labs (Recursion).'
+
+- date: Jan 2026
+  text: '<a href="https://openreview.net/forum?id=ajywV0kKXk">h-MINT</a> accepted to ICLR 2026.'
+
+- date: Oct 2025
+  text: '<a href="https://arxiv.org/abs/2510.22304">ODesign</a> is out on arXiv.'
+
+- date: Jan 2025
+  text: 'dyAb accepted to AAAI 2025 as an oral.'
+
+- date: Dec 2024
+  text: 'R3Design published in <em>Briefings in Bioinformatics</em>.'
+
+- date: Aug 2024
+  text: 'Finished my M.Sc. and started the Ph.D. at McGill and Mila.'
