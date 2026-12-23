@@ -16,6 +16,6 @@ links:
   #   url: /assets/cv.pdf
 
 bio: |
-  <p>I'm a Ph.D. student in Computer Science at <a href="https://www.mcgill.ca/">McGill University</a> and <a href="https://mila.quebec/en">Mila</a>, advised by <a href="https://www.cs.mcgill.ca/~blanchem/">Prof. Mathieu Blanchette</a>. Before that I did my M.Sc. at McGill and a B.Eng. at Beijing University of Posts and Telecommunications. I'm currently a research intern at <a href="https://www.valencelabs.com/">Valence Labs</a>, working with <a href="https://folinoid.com/">Dr. Emmanuel Bengio</a>.</p>
+  <p>I'm a Ph.D. student in Computer Science at <a href="https://www.mcgill.ca/">McGill University</a> and <a href="https://mila.quebec/en">Mila</a>, advised by <a href="https://www.cs.mcgill.ca/~blanchem/">Prof. Mathieu Blanchette</a>. Before that, I did my M.Sc. at McGill. I'm currently a research intern at <a href="https://www.valencelabs.com/">Valence Labs</a>, working with <a href="https://folinoid.com/">Dr. Emmanuel Bengio</a>.</p>
   <p>My research focuses on machine learning for biology. Most of my work has been on structure-based models for biomolecules, including inverse folding for proteins, RNA and their complexes, antibody design, and protein–ligand binding affinity prediction. More recently, I've been developing statistical methods for auditing and correcting generative models.</p>
   <p>I live in Montréal and I'm slowly learning French (lentement mais sûrement).</p>
